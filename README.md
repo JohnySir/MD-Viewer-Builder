@@ -41,8 +41,8 @@ Ensure you have **Python 3.10+** installed. The final executable requires **Micr
 ### 2. Setup
 Clone the repository and install the builder dependencies:
 ```powershell
-git clone https://github.com/your-username/md-viewer.git
-cd md-viewer
+git clone https://github.com/JohnySir/MD-Viewer-Builder.git
+cd MD-Viewer-Builder
 pip install -r requirements.txt
 ```
 
