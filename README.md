@@ -82,26 +82,3 @@ If you are running the EXE in a **Windows Sandbox** or a very clean OS installat
 2. The app is optimized for the **Edge/Chromium** engine. If the environment defaults to an older IE engine, some styles may not render.
 3. The app includes a built-in polling mechanism to ensure the JS-Python bridge initializes correctly even in slower virtual environments.
 
----
-
-## 🤝 Contributing
-
-Contributions are welcome! Whether it's a new CSS theme, improved Markdown plugins, or better CLI feedback—feel free to open a PR.
-
-1. Fork the Project
-2. Create your Feature Branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your Changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the Branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
----
-
-## 📜 License
-
-Distributed under the MIT License. See `LICENSE` for more information.
-
----
-
-<p align="center">
-  Developed with ❤️ for the Markdown Community.
-</p>
